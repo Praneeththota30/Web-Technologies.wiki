@@ -23,6 +23,16 @@ Android Studio
 This image is to show the current location of the user
 ![](https://github.com/Praneeththota30/Web-Technologies/blob/master/ICPs/ICP11/Documentation/1-1.jpeg)
 
+This image is for proximity sensor which detects the object and tells us about whether the object is far or near
+![](https://github.com/Praneeththota30/Web-Technologies/blob/master/ICPs/ICP11/Documentation/1.jpeg)
+![](https://github.com/Praneeththota30/Web-Technologies/blob/master/ICPs/ICP11/Documentation/2.jpeg)
+
+
+This image is for Camera Application
+![](https://github.com/Praneeththota30/Web-Technologies/blob/master/ICPs/ICP11/Documentation/6.jpeg)
+![](https://github.com/Praneeththota30/Web-Technologies/blob/master/ICPs/ICP11/Documentation/10.jpeg)
+
+
 This image is to show the path between the users current location and destination
 ![](https://github.com/Praneeththota30/Web-Technologies/blob/master/ICPs/ICP11/Documentation/3-1.jpeg)
 
